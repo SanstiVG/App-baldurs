@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "402328736361",
+    "project_id": "miappinterfacessantiagovazquez",
+    "storage_bucket": "miappinterfacessantiagovazquez.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402328736361:android:bf896d30b8eb0bc17d88f8",
+        "android_client_info": {
+          "package_name": "com.santiagovg.baldurswiki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9ZbYASKfDFsBL1eoyUroMZNLAMWMqAag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402328736361:android:9b5a0914afeb5f877d88f8",
+        "android_client_info": {
+          "package_name": "com.santiagovg.baldurswiki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9ZbYASKfDFsBL1eoyUroMZNLAMWMqAag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

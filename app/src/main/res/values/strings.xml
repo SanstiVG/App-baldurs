@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Baldur\'s InfoMobile</string>
+    <string name="titulo">Baldur\'s Gate 3</string>
+    <string name="fotos_titulo">Fotos del juego</string>
+    <string name="personajes_titulo">Compañeros jugables</string>
+    <string name="nombre_astarion">Astarion</string>
+    <string name="nombre_gale">Gale</string>
+    <string name="nombre_karlach">Karlach</string>
+    <string name="nombre_laezel">Lae´zel</string>
+    <string name="nombre_shadowheart">Shadow Heart</string>
+    <string name="nombre_wyll">Wyll</string>
+    <string name="nombre_halsin">Halsin</string>
+    <string name="nombre_jaheria">Jaheria</string>
+    <string name="nombre_minsc">Minsc</string>
+    <string name="nombre_minthara">Minthara</string>
+    <string name="clases_titulo">Clases</string>
+    <string name="clase1_barbaro">Barbaro</string>
+    <string name="clase2_bardo">Bardo</string>
+    <string name="clase3_clerigo">Clerigo</string>
+    <string name="clase4_druida">Druida</string>
+    <string name="clase5_guerrero">Guerrero</string>
+    <string name="clase6_monje">Monje</string>
+    <string name="clase7_paladin">Paladin</string>
+    <string name="clase8_cazador">Cazador</string>
+    <string name="clase9_asesino">Asesino</string>
+    <string name="clase10_hechicero">Hechicero</string>
+    <string name="clase11_brujo">Brujo</string>
+    <string name="clase12_mago">Mago</string>
+    <string name="cd_fab_start">start</string>
+    <string name="bottom_navigation_menu">Inicio</string>
+    <string name="bottom_navigation_perfil">Perfil</string>
+    <string name="bottom_navigation_ficha">Ficha</string>
+    <string name="bottom_navigation_info">Información</string>
+    <string name="placeholder_search">Buscar</string>
+    <string name="edit">Editar</string>
+    <string name="edit_mensaje">Editar no está disponible</string>
+    <string-array name="info_titulos">
+        <item>Biografía</item>
+        <item>Acerca del juego</item>
+        <item>Junta a tu grupo</item>
+    </string-array>
+    <string-array name="info_textos">
+        <item>Reúne a tu grupo y vuelve a los Reinos Olvidados en un relato de compañerismo y traición, sacrificio y supervivencia, además de la atracción de un poder absoluto.</item>
+        <item>Reúne a tu grupo y regresa a los Reinos Olvidados en una historia de compañerismo, traición, sacrificio, supervivencia y la atracción de un poder absoluto. Unas misteriosas aptitudes empiezan a surgir en tu interior por obra de un parásito de los azotamentes que te han implantado en el cerebro. Resístete y vuelve a la oscuridad contra sí misma o abraza la corrupción y conviértete en el mal supremo. De manos de los creadores de Divinity: Original Sin 2, llega un juego de rol para la nueva generación de consolas, ambientado en el mundo de Dungeons and Dragons.</item>
+        <item>Elige entre 12 clases y 11 razas del manual de jugador de DyD para crear tu propia identidad, o bien juega con un héroe con origen, que cuenta con su propio trasfondo. También puedes abrazar tu corrupción interior como el Ansia Oscura, un héroe con un origen completamente personalizable con sus propias mecánicas e historia. Elijas a quien elijas, prepárate para vivir aventuras, saquear, combatir y vivir romances a lo largo y ancho de los Reinos Olvidados y más allá. Reúne al grupo. Disfruta de la aventura online con un grupo de hasta cuatro jugadores.</item>
+    </string-array>
+    <string-array name="tareasficha">
+    <item>Crear Nombre</item>
+    <item>Pensar en una historia</item>
+    <item>Añadir las estadisticas</item>
+    <item>Diseñar el personaje</item>
+    </string-array>
+</resources>
